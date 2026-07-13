@@ -1,0 +1,131 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Inter", sans-serif;
+
+}
+
+.container{
+    padding: 80px 8%;
+}
+
+/* nav */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 8%;
+    align-items: center;
+}
+
+.logo-part img {
+    width: 50px;
+}
+
+.button button {
+    justify-content: right;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+
+}
+
+.menu ul {
+    display: flex;
+    margin-left: 80px;
+    gap: 50px;
+}
+
+.menu ul li {
+    list-style: none;
+
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: rgb(53, 52, 52);
+    font-size: 16px;
+
+
+}
+
+
+.button button {
+    background-color: #E8Ba2E;
+    padding: 20px 30px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+
+}
+
+
+
+/* ------------------------------------------------------------------------------------- */
+
+/* header */
+/* -------------------------------------------------------------  */
+.containerr{
+    padding: 0px 8%;
+}
+header {
+    height: 100vh;
+    height: 100vh;
+    /* width: 100%; */
+    /* Background Image */
+    background-image: url("./img/Background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* Center Content */
+    display: flex;
+    align-items: flex-end;
+    border-radius: 10px;
+    color: white;
+    padding: 0px 0px 100px 50px;
+}
+
+.hed button{
+    background-color: #E8Ba2E;
+    padding: 20px 30px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.hed h1{
+    font-size: 88px;
+    font-weight: 700;
+}
+.hed p{
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+
+
+/* update */
+.update-container{
+    padding: 15px 8% 0px 8%;
+}
+.card-container
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 90px;
+    background-color: #E8Ba2E;
+}
+
+.card-container h1{
+    font-size: 72px;
+}
+.card-container p{
+    font-size: 16px;
+    /* margin-bottom: 30px; */
+}
