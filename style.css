@@ -186,3 +186,49 @@ header {
     cursor: pointer;
     
 }
+
+
+
+/* table */
+
+.table-sec h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+    
+}
+.table-sec p{
+    margin-bottom: 10px; 
+}
+.table-sec{
+    border: 1px solid rgb(165, 163, 163);
+    border-radius: 12px;
+    padding: 30px;
+    margin: 80px auto;
+    max-width: 1280px;
+   
+}
+thead td{
+    background-color: #A73131;
+    font-weight: 700;
+    color: white;
+}
+td{
+    padding: 20px 100px 20px 60px;
+    border: 1px solid black;
+}
+table{
+    border-collapse: collapse;
+  margin: 10px auto;
+
+}
+
+.td-color{
+    color: #A73131;
+    font-weight: 600;
+}
+.match{
+    font-weight: 600;
+}
+.venue{
+    color: rgb(111, 111, 111);
+}
