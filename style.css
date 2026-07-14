@@ -175,60 +175,262 @@ header {
 
 .dis-btn {
     text-align: center;
-    
+
 }
-.dis-btn button{
- background-color: #E8Ba2E;
+
+.dis-btn button {
+    background-color: #E8Ba2E;
     padding: 20px 30px;
     border: none;
     border-radius: 10px;
     font-weight: 600;
     cursor: pointer;
-    
+
 }
 
 
 
 /* table */
 
-.table-sec h2{
+.table-sec h2 {
     font-size: 32px;
     margin-bottom: 10px;
-    
+
 }
-.table-sec p{
-    margin-bottom: 10px; 
+
+.table-sec p {
+    margin-bottom: 10px;
 }
-.table-sec{
+
+.table-sec {
     border: 1px solid rgb(165, 163, 163);
     border-radius: 12px;
     padding: 30px;
     margin: 80px auto;
     max-width: 1280px;
-   
+
 }
-thead td{
+
+thead td {
     background-color: #A73131;
     font-weight: 700;
     color: white;
 }
-td{
+
+td {
     padding: 20px 100px 20px 60px;
     border: 1px solid black;
 }
-table{
+
+table {
     border-collapse: collapse;
-  margin: 10px auto;
+    margin: 10px auto;
 
 }
 
-.td-color{
+.td-color {
     color: #A73131;
     font-weight: 600;
 }
-.match{
+
+.match {
     font-weight: 600;
 }
-.venue{
+
+.venue {
     color: rgb(111, 111, 111);
+}
+
+
+
+/* ===========================
+   Countdown Section
+=========================== */
+
+.countdown{
+    padding:100px 8%;
+    background:#f8f8f8;
+}
+
+.countdown .container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.countdown-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.countdown-title h2{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.countdown-title p{
+    color:#666;
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.countdown-box{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-bottom:60px;
+}
+
+.time-box{
+    width:180px;
+    padding:35px 20px;
+    background:#f4c324;
+    border-radius:12px;
+    text-align:center;
+    transition:.3s;
+}
+
+.time-box:hover{
+    transform:translateY(-8px);
+}
+
+.time-box h3{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.time-box span{
+    font-size:18px;
+    font-weight:600;
+}
+
+.tour-card{
+    background:white;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:50px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.tour-text{
+    flex:1;
+    min-width:320px;
+}
+
+.tour-text h3{
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.tour-text p{
+    line-height:1.8;
+    color:#666;
+    margin-bottom:20px;
+}
+
+.tour-text ul{
+    margin-bottom:30px;
+    padding-left:20px;
+}
+
+.tour-text li{
+    margin-bottom:10px;
+}
+
+.tour-text a{
+    display:inline-block;
+    text-decoration:none;
+    background:#f4c324;
+    color:black;
+    padding:14px 28px;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.tour-text a:hover{
+    background:#dca90d;
+}
+
+.trophy{
+    flex:1;
+    min-width:250px;
+    text-align:center;
+    font-size:180px;
+}
+
+@media(max-width:768px){
+
+    .countdown-title h2{
+        font-size:34px;
+    }
+
+    .tour-card{
+        padding:30px;
+        text-align:center;
+    }
+
+    .tour-text ul{
+        list-style:none;
+        padding:0;
+    }
+
+    .trophy{
+        font-size:120px;
+    }
+
+}
+
+
+
+/* footer */
+.upper {
+    display: flex;
+    align-items: center;
+}
+
+footer {
+    background-color: rgb(0, 0, 0);
+    color: rgb(223, 222, 222);
+    padding: 50px 8%;
+}
+
+footer img {
+    width: 60px;
+}
+
+.upper{
+    display: flex;
+    justify-content: space-between;
+}
+.upper-left{
+    display: flex;
+
+}
+
+.lower {
+    display: flex;
+    /* flex-direction: row; */
+    justify-content: space-between;
+}
+
+.left {
+    display: flex;
+    gap: 30px;
+}
+
+.right {
+    display: flex;
+    gap: 30px;
+}
+
+.logo{
+    font-size: 30px;
+   display: flex;
+   gap: 20px;
 }
