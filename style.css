@@ -5,7 +5,7 @@
 
 }
 
-.container{
+.container {
     padding: 80px 8%;
 }
 
@@ -67,9 +67,10 @@ nav {
 
 /* header */
 /* -------------------------------------------------------------  */
-.containerr{
+.containerr {
     padding: 0px 8%;
 }
+
 header {
     height: 100vh;
     height: 100vh;
@@ -88,7 +89,7 @@ header {
     padding: 0px 0px 100px 50px;
 }
 
-.hed button{
+.hed button {
     background-color: #E8Ba2E;
     padding: 20px 30px;
     border: none;
@@ -97,11 +98,12 @@ header {
     cursor: pointer;
 }
 
-.hed h1{
+.hed h1 {
     font-size: 88px;
     font-weight: 700;
 }
-.hed p{
+
+.hed p {
     font-size: 20px;
     font-weight: 600;
     margin-top: 40px;
@@ -111,21 +113,76 @@ header {
 
 
 /* update */
-.update-container{
+.update-container {
     padding: 15px 8% 0px 8%;
 }
-.card-container
-{
+
+.card-container {
     display: flex;
     justify-content: space-between;
     padding: 50px 90px;
     background-color: #E8Ba2E;
 }
 
-.card-container h1{
+.card-container h1 {
     font-size: 72px;
 }
-.card-container p{
+
+.card-container p {
     font-size: 16px;
     /* margin-bottom: 30px; */
+}
+
+
+
+/* explore */
+.explore {
+    padding: 80px 12% 0px 12%;
+}
+
+.explore h1 {
+    text-align: center;
+    font-size: 56px;
+    margin-bottom: 50px;
+}
+
+.card {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.card h2 {
+
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card p {
+
+    font-size: 16px;
+    margin-bottom: 10px;
+
+}
+
+.text {
+    padding: 20px;
+}
+
+.text ul li {
+    margin-left: 20px;
+}
+
+.dis-btn {
+    text-align: center;
+    
+}
+.dis-btn button{
+ background-color: #E8Ba2E;
+    padding: 20px 30px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    
 }
